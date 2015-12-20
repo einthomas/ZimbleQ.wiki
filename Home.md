@@ -7,5 +7,7 @@ ZimbleQ is a lightweight image viewer.
 * lightning fast
 * very resource friendly
 * lightweight
+* online image search
 
+---
 > (c) [Icecubegames](http://www.icecubegames.com) [kompletter Kopierschutz]
