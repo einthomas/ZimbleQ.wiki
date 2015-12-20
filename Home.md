@@ -8,4 +8,4 @@ ZimbleQ is a lightweight image viewer.
 * very resource friendly
 * lightweight
 
-> (c) The Makers [kompletter Kopierschutz]
+> (c) Icecubegames [kompletter Kopierschutz]
