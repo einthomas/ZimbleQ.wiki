@@ -8,7 +8,7 @@ Ist die komplette Geilheit!
 * 125g Zucker
 * 1 Päckchen Vanillezucker (zur Not auch Vanillinzucker)
 * 1/4 TL Muskatnuss
-* 100ml Brandy (dunkle)
+* 100ml Brandy (dunkel)
 * 50ml Rum (dunkel)
 * 1/4 L Milch
 * 1/4 L Sahne (= ungeschlagener Schlagobers)
