@@ -15,8 +15,8 @@ Ist die komplette Geilheit!
 
 ## Instructions ##
 
-1 Eier, für ca. 3min, mixen
-2 Stückweise Zucker, Muskatnuss und Vanillezucker dazu mixen
-3 Zuerst Brandy und Rum einmixen und danach die Milch und Sahne einrühren
-4 Den Eggnog ca. 30min in den Kühlschrank stellen
-5 Fertig
+1. Eier, für ca. 3min, mixen
+2. Stückweise Zucker, Muskatnuss und Vanillezucker dazu mixen
+3. Zuerst Brandy und Rum einmixen und danach die Milch und Sahne einrühren
+4. Den Eggnog ca. 30min in den Kühlschrank stellen
+5. Fertig
