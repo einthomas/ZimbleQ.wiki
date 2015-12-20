@@ -2,7 +2,7 @@
 
 Ist die komplette Geilheit!
 
-## Ingredients ##
+## Ingredients (für ca. 3/4 L) ##
 
 * 3 Eier
 * 125g Zucker
