@@ -1,0 +1,11 @@
+# Welcome to the ZimbleQ wiki! #
+
+ZimbleQ is a lightweight image viewer.
+
+## Features ##
+
+* lightning fast
+* very resource friendly
+* lightweight
+
+> (c) The Makers [kompletter Kopierschutz]
