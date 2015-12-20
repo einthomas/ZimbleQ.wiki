@@ -9,5 +9,9 @@ ZimbleQ is a lightweight image viewer.
 * lightweight
 * online image search
 
+## Links ##
+
+* [FAQ](faq)
+
 ---
 > (c) [Icecubegames](http://www.icecubegames.com) [kompletter Kopierschutz]
